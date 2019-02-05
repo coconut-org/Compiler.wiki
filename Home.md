@@ -1,24 +1,24 @@
 # Types
 
--[ ] Integer
--[ ] Float
--[ ] Array
--[ ] Bin
--[ ] Oct
--[ ] Bin
--[ ] Hex
--[ ] String
+- [ ] Integer
+- [ ] Float
+- [ ] Array
+- [ ] Bin
+- [ ] Oct
+- [ ] Bin
+- [ ] Hex
+- [ ] String
 
 # Functions
 
--[ ] Print
--[ ] Read
--[ ] WaitUntil
+- [ ] Print
+- [ ] Read
+- [ ] WaitUntil
 
 
 # Math Operands
 
--[ ] (*)
--[ ] (-)
--[ ] (+)
--[ ] (/)
+- [ ] (*)
+- [ ] (-)
+- [ ] (+)
+- [ ] (/)
